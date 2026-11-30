@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v1.8.1 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.8.1/pikapang_v1.8.1.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.8.1/pikapang_v1.8.1.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.8.1)
+**v1.9.0 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.0/pikapang_v1.9.0.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.0/pikapang_v1.9.0.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.0)
 
-為「內建通用 AI（免訓練主動索敵）」新增**同圖邊打邊學（視覺自適應）**與**高純度怪體核心全帶補掃**，長時間掛在同一張地圖會越打越順：自動以地圖座標記住並濾除背景干擾與靜止裝飾、擷取真怪核心特徵於同層主動戰場帶高速補掃漏網怪、支援殘血短綠條與孤立血條直補目標框、在中大型怪圖過濾地上楓幣與藥丸掉寶、依小地圖紅點自動排除同圖其他玩家與大型坐騎特效，並與學圖「邊打邊學」雙向聯動。同步修正跨圖打圖鑑超時臨界撿卡誤判並整理底層架構提升穩定度。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」套用。
+全面升級「內建通用 AI（免訓練主動索敵）」新一代全怪物辨識核心，並新增**靜態背景自動學習過濾、跨幀持續追蹤續框、角色移動尾跡寵物／坐騎防護、大位移跳躍畫面對齊**與**NPC 對話氣泡／聊天框半截他玩家名牌聯防**。大幅降低昭和村、楓葉古城、仙人掌沙漠、神木村與西門町等多元場景的立牌、壁掛時鐘、NPC 氣泡與其他玩家誤框，並強化受擊閃爍、巨型傷害字與左緣活動圖示遮擋時的索敵連貫度。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」套用。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
