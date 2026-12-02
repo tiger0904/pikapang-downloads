@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v1.9.5 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.5/pikapang_v1.9.5.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.5/pikapang_v1.9.5.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.5)
+**v1.9.6 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.6/pikapang_v1.9.6.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.6/pikapang_v1.9.6.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.6)
 
-針對 **自動打圖鑑高速秒殺與光環／碰觸清怪角色** 全面升級：在「❖ 自動打圖鑑」步驟 ① 新增 **⚡ 靠近即秒殺（免停步出招、零空揮、全平台高速連巡）** 一鍵模式，並全面強化掃描位移補償、死亡殘影清除、中段高台與超寬新圖中段視覺找繩主動探索、依平台寬度動態換層節奏及連續二段跳不煞停；同步新增快速掛機步驟動態高亮、打圖鑑 30 秒無出手醒目提醒，並修正高階長排 Buff 誤判與名牌誤鎖底部按鍵列問題。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」套用。
+徹底根治 **劍士「正向突進（需前方有怪）」不開索敵原地卡放** 問題（自動先放方向鍵、無索敵位移驗證順接主攻、自適應退避與重複按鍵防呆，不開 AI 索敵也能流暢來回清怪）；同步修復 **來人自動問話送出失敗（`UNKNOWN`）**、**自動更新後版本清單未同步導致無法再一鍵「立即更新」**，並提升繩索／梯子視覺辨識精準度與診斷包完整度。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」套用一次即可恢復後續一鍵更新。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
