@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v1.9.6 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.6/pikapang_v1.9.6.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.6/pikapang_v1.9.6.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.6)
+**v1.9.7 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.7/pikapang_v1.9.7.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.7/pikapang_v1.9.7.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.7)
 
-徹底根治 **劍士「正向突進（需前方有怪）」不開索敵原地卡放** 問題（自動先放方向鍵、無索敵位移驗證順接主攻、自適應退避與重複按鍵防呆，不開 AI 索敵也能流暢來回清怪）；同步修復 **來人自動問話送出失敗（`UNKNOWN`）**、**自動更新後版本清單未同步導致無法再一鍵「立即更新」**，並提升繩索／梯子視覺辨識精準度與診斷包完整度。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」套用一次即可恢復後續一鍵更新。
+全面升級 **自動打圖鑑與多職業移動流暢度**：畫面辨識提前在背景與定位並行運作、幾乎零等待銜接；改善 **法師單平台瞬移一路打到最底**、**四向瞬移與上下換層速度**、**「靠近即秒殺」連貫橫掃不回頭急煞**，以及 **全面去除一般移動多餘小碎步**（僅繩索微調、圖內傳送門與跨圖傳點保留精準對位）；並修正暗底地圖右側真繩誤遮、懸空死繩脫困與爬繩遭怪擊退誤拉黑等問題。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」即可升級。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
