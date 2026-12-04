@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v1.9.8 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.8/pikapang_v1.9.8.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.8/pikapang_v1.9.8.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.8)
+**v1.9.9 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.9/pikapang_v1.9.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.9/pikapang_v1.9.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.9)
 
-全面升級 **內建通用 AI 怪物辨識準確率（新一代高容量模型、誤框大降、維持流暢推論）** 與 **自動打圖鑑六大刷卡效率最佳化**：步驟 ② 新增 **⚡ 最短路徑重排** 自動規劃最少折返的跨圖順序，步驟 ③ 進階抽屜新增 **超時先延後至清單尾端補刷一次**，並強化怪群優先清場、生怪熱層調度、擊殺後快速核銷掉卡訊息與背景辨識自適應節流；同步修正大型貼身怪盲區漏抓、右側組隊名單與安全區隊友血條誤框、冷啟動楓幣袋過濾等實機問題。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」即可升級。
+重點強化 **純後臺換頻與商店清單捲動（遇到滑鼠滾輪無效時自動改採後臺捲軸滑塊拖曳＋箭頭長按並記住有效捲動方式，全程不搶滑鼠）** 與 **授權線上續費加時免重開**，並同步修正法師上下瞬高度上限設定、跨圖打圖鑑遇阻自動延後重試、AI 自動回覆支援含斜線模型名稱（如 OpenRouter 格式）、背景辨識存檔流暢化、跨午夜日誌自動切換與自動更新斷點續傳／安全回滾等穩定性問題。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」即可升級。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
