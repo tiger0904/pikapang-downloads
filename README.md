@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v1.9.9 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.9/pikapang_v1.9.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V1.9.9/pikapang_v1.9.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V1.9.9)
+**v2.0.0 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V2.0.0/pikapang_v2.0.0.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V2.0.0/pikapang_v2.0.0.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V2.0.0)
 
-重點強化 **純後臺換頻與商店清單捲動（遇到滑鼠滾輪無效時自動改採後臺捲軸滑塊拖曳＋箭頭長按並記住有效捲動方式，全程不搶滑鼠）** 與 **授權線上續費加時免重開**，並同步修正法師上下瞬高度上限設定、跨圖打圖鑑遇阻自動延後重試、AI 自動回覆支援含斜線模型名稱（如 OpenRouter 格式）、背景辨識存檔流暢化、跨午夜日誌自動切換與自動更新斷點續傳／安全回滾等穩定性問題。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」即可升級。
+跨代升級 **自動打圖鑑與多層追怪實機效率**（背景超前辨識自適應有效窗與首幀零等待開打、聊天掉卡驗卡背景化不卡招、突進起手連段自動收距貼近、無上跳同層真繩複用與平滑假柱過濾、高台防餓死及跨圖轉場與回家卷軸捷徑加速），並全面重整 **AI 自動回覆分段防自回保護、主控臺健康警示同步、背景辨識無頓挫存檔、跨圖導航防乒乓與純座標行走細節**。使用主控臺「立即更新」，或下載 ZIP 到「授權與關於 → 用下載好的 zip 更新／修復」即可升級。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
