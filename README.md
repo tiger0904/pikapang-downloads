@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.1.3 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.3/pikapang_v3.1.3.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.3/pikapang_v3.1.3.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.1.3)
+**v3.1.4 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.4/pikapang_v3.1.4.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.4/pikapang_v3.1.4.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.1.4)
 
-延續 **v3.1 功能獨立九主頁工作台**，本版主打 **自動打圖鑑全面進化**：新增 **每張圖單列黑盒子戰報與選用「自動」清圖模式**、**多怪地圖跨夜斷線進度自動續接**、**匯入路線包一鍵排入打圖鑑**；並全面強化 **多怪分層圖自動換層防久蹲**、**純圖鑑模式定時回村清包與跨大陸錯村防呆**、**雙大陸真實回村流形與跨機路線包原點自動對齊**、**紅點意圖分類 1 跳鄰圖避讓**，同時徹底修正 **亮雪地圖掉卡識別漏判**、**未具名雙怪卡去重** 與 **不可撿地板卡 45 秒冷卻防死循環**。使用主控臺「立即更新」，或下載 ZIP 到「⚙ 系統與日誌 → 從本地 ZIP 更新／修復」即可升級（楓星測謊助手維持現行正式版 `v1.6.2`）。
+延續 **v3.1 功能獨立九主頁工作台**，本版為全系統穩定度與隱私安全大幅強化版（同步推出 **楓星測謊助手 `v1.6.3`**）：重點修正 **助跑抓繩防卡鍵與副攻冷卻空煞車**、**四大進階設定獨立視窗欄位與按鍵格直接錄鍵**、**匯入世界圖一鍵排序與單圖戰報防錯位**、**跨機多跳原點對齊與長暫停防誤跳圖**、**多怪圖跨角色進度隔離與左遮二卡計數**、**換頻／商店死亡復活藍窗安全護欄**、**紅點「先走入再原地盯梢」辨識**、**診斷包零原圖嚴格打碼與黑盒子戰報歸因修正**，以及 **授權自助解綁誠實提示與更新器斷電復原保護**。使用主控臺「立即更新」，或下載 ZIP 到「⚙ 系統與日誌 → 從本地 ZIP 更新／修復」即可升級。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
