@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.1.7 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.7/pikapang_v3.1.7.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.7/pikapang_v3.1.7.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.1.7)
+**v3.1.8 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.8/pikapang_v3.1.8.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.8/pikapang_v3.1.8.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.1.8)
 
-延續 **v3.1 功能獨立九主頁工作台**，本版主打 **Windows 100%～200% 顯示縮放與文字大小全面適配**、**多種 16:9 遊戲解析度相容支援** 與 **防測謊圖片動態視覺定位**（同步推出 **楓星測謊助手 `v1.6.6`**）：主控臺、更新器、授權視窗、路線畫布、世界地圖管理與拓撲圖、框選工具與全部進階設定彈窗皆支援多縮放比例、文字大小放大、小螢幕筆電工作區自動收合換行與跨螢幕拖移自動重縮放；遊戲視窗除 `1280×720` 外亦相容 `1024×576`～`3840×2160` 常見 16:9 與黑邊 16:10／21:9 解析度（小螢幕筆電自動降階，不需重設既有座標與配置）；防測謊全面升級為動態視覺定位，可即時追蹤因解析度縮放或字型換行下推而移位的驗證碼圖塊、輸入框與確認鈕，並同步升級離線「本機圖片測試」支援全解析度截圖自動排序。使用主控臺「立即更新」，或下載 ZIP 到「⚙ 系統與日誌 → 從本地 ZIP 更新／修復」即可升級。
+延續 **v3.1 功能獨立九主頁工作台** 與多 DPI／多解析度全面適配，本版同步推出 **楓星測謊助手 `v1.6.7`**，重點根治以系統管理員身分啟動或更新／唯讀目錄下因工作目錄漂移造成的「插件出錯」，補齊背景綁定自動圖色備援與最小化遊戲視窗自動還原（徹底解決測謊助手「框選看得到畫面但按開始卻插件出錯」），並於 `logs\診斷-日期.log` 補齊去敏異常代號方便排錯。使用主控臺「立即更新」，或下載 ZIP 到「⚙ 系統與日誌 → 從本地 ZIP 更新／修復」即可升級。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
