@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.1.8 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.8/pikapang_v3.1.8.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.8/pikapang_v3.1.8.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.1.8)
+**v3.1.9 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.9/pikapang_v3.1.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.1.9/pikapang_v3.1.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.1.9)
 
-延續 **v3.1 功能獨立九主頁工作台** 與多 DPI／多解析度全面適配，本版同步推出 **楓星測謊助手 `v1.6.7`**，重點根治以系統管理員身分啟動或更新／唯讀目錄下因工作目錄漂移造成的「插件出錯」，補齊背景綁定自動圖色備援與最小化遊戲視窗自動還原（徹底解決測謊助手「框選看得到畫面但按開始卻插件出錯」），並於 `logs\診斷-日期.log` 補齊去敏異常代號方便排錯。使用主控臺「立即更新」，或下載 ZIP 到「⚙ 系統與日誌 → 從本地 ZIP 更新／修復」即可升級。
+延續 **v3.1 功能獨立九主頁工作台** 與多 DPI／多解析度全面適配，本版同步推出 **楓星測謊助手 `v1.6.8`**，重點修復自動更新程式提早結束（代碼 1）、修正原生 `1280×720` 追怪／辨識精度與降低背景掃描負擔、消除啟動誤報「背景保護：插件出錯」並細化診斷階段碼，同時在 **⚔ 戰鬥與技能** 主頁還原完整 **「方向指令連招（狂狼勇士／搓招連貫打法）」** 設定區塊與「預覽展開」。若由 `v3.1.7`／`v3.1.8` 升級，請下載本版 ZIP 至「⚙ 系統與日誌 → 從本地 ZIP 更新／修復」套用一次（之後即可恢復一鍵線上更新）。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與學圖模式維持分開，不需重新設定即可直接使用。
 
