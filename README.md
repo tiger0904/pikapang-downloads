@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.3.10 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.10/pikapang_v3.3.10.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.10/pikapang_v3.3.10.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.3.10)
+**v3.3.11 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.11/pikapang_v3.3.11.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.11/pikapang_v3.3.11.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.3.11)
 
-本版為 **實機穩定度深度修復版**（**楓星測謊助手同步推出 `v1.6.14`**）：徹底根治 **錄製模式觸發自動回覆／Discord 後誤走回原點不續攻**（背景守護全面唯讀查詢不再誤觸換圖判定、連環暫停與補鍵衝突原地重試完整恢復中斷前動作）；同步與測謊助手 `v1.6.14` 修復 **自動回覆頻繁誤判「玩家訊息已更新」而跳過**（繁簡字形等價比對與名牌視覺覆核、送出前紅點短暫重疊／背景特效遮擋短重試與清楚跳過明細，完整保留異人與 GM 優先保護），以及 **測謊火眼答題超時與確認鈕定位切偏**（送圖逾時秒數向上取整對齊完整可用預算、單次查詢獨立逾時防跨境掉包卡死、純答題超時未扣點免重抓直接快重送，並修補確認鈕中央白字斷裂確保驗證圖塊與點擊座標準確）。
+本版為 **測謊答題穩定度專項修復版**（**楓星測謊助手同步推出 `v1.6.15`**）：徹底根治實機偶發 **測謊答案已正確打進輸入框卻未送出直至逾時** 的問題——聚焦輸入框與點擊「確認」鈕全面改採單次連貫按住式背景點擊，避開前景視窗實體滑鼠拉走游標與極短單擊漏點；若首點僅使輸入框失焦導致答案仍留框內，會立刻自動補點「確認」鈕，必要時先自動點回輸入框恢復焦點再按 Enter 補送並加上快速點擊兜底，同時完整保留 `v3.3.10` 的錄製原地不斷攻續打、自動回覆目標穩定化與火眼超時修復。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與錄製模式維持獨立保存，不需重新設定即可直接使用。
 
