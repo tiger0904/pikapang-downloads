@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.3.12 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.12/pikapang_v3.3.12.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.12/pikapang_v3.3.12.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.3.12)
+**v3.3.13 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.13/pikapang_v3.3.13.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.13/pikapang_v3.3.13.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.3.13)
 
-本版帶來實機穩定度全面升級與新功能（**楓星測謊助手同步推出 `v1.6.16`**）：於 **「✚ 喝水與商人」** 新增**自動餵寵物（不設固定鍵、邊打邊吃不停手）**；測謊流程改為**輸入答案後優先按 Enter、失敗才找確認鈕補送**並修復細長無襯線角標「1」漏判／誤判逾時；自動回覆與測試發話升級**三層背景聚焦（連貫按住點擊＋空白自動按 Enter 喚出游標＋修正未聚焦誤停用中文輸入＋純英數背景按鍵兜底）**；同時徹底根治**玩具城時鐘塔等系列兄弟圖**（`<1>～<4>` 完整標題、縱向高塔小地圖與邊框防誤判）與**全畫面瞬閃濾鏡**遮擋小地圖的失讀問題。
+本版為 **自動回覆與測試發話收尾切出專項修復版**（**楓星測謊助手同步推出 `v1.6.17`**）：徹底解決部分電腦背景發話送出後，聊天輸入框不會自動切出導致後續掛機按鍵打進聊天欄的問題——於送出並清空輸入框後、點擊畫面中央前先以純鍵盤單按 `ESC` 安全切出對話框（零誤開系統選單、全程嚴守停機與測謊優先保護），並完整保留 `v3.3.12` 的**自動餵寵物（不設固定鍵、邊打邊吃不停手）**、測謊優先按 Enter 送出與細長角標「1」辨識、自動回覆三層背景聚焦、玩具城兄弟圖辨識與全畫面瞬閃防失讀。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與錄製模式維持獨立保存，不需重新設定即可直接使用。
 
