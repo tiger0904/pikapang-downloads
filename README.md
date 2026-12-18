@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.3.13 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.13/pikapang_v3.3.13.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.13/pikapang_v3.3.13.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.3.13)
+**v3.3.14 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.14/pikapang_v3.3.14.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.3.14/pikapang_v3.3.14.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.3.14)
 
-本版為 **自動回覆與測試發話收尾切出專項修復版**（**楓星測謊助手同步推出 `v1.6.17`**）：徹底解決部分電腦背景發話送出後，聊天輸入框不會自動切出導致後續掛機按鍵打進聊天欄的問題——於送出並清空輸入框後、點擊畫面中央前先以純鍵盤單按 `ESC` 安全切出對話框（零誤開系統選單、全程嚴守停機與測謊優先保護），並完整保留 `v3.3.12` 的**自動餵寵物（不設固定鍵、邊打邊吃不停手）**、測謊優先按 Enter 送出與細長角標「1」辨識、自動回覆三層背景聚焦、玩具城兄弟圖辨識與全畫面瞬閃防失讀。
+本版帶來實機穩定度全面強化與手機遠端監看新功能（**楓星測謊助手同步推出 `v1.6.18`**）：新增 **Discord 關鍵告警推播與手機查詢（`!狀態`／`!截圖`，底層隔離絕不誤打公頻）**；強化**測謊角標「3」黏框辨識、重試剩餘時間判斷與測謊失敗過圖安全鎖定**；修復**錄製模式在亮背景地圖跨圈誤判換圖**與**雙產品高塔 400 像素自動找小地圖**；並補齊**繁簡混雜防自回、斷線維護視窗防誤關、離開商店按鈕與聊天捲動點擊強化、全畫面瞬閃血魔條防護、步行回村雙向驗證與長掛防鎖／BUFF 節奏自然化**，同時完整保留 `v3.3.12`/`v3.3.13` 的自動餵寵物、測謊優先按 Enter、聊天送出自動 `ESC` 切出與玩具城兄弟圖辨識。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與錄製模式維持獨立保存，不需重新設定即可直接使用。
 
