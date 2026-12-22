@@ -2,9 +2,9 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、問題都找這裡）
 
-**v3.5.2 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.2/pikapang_v3.5.2.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.2/pikapang_v3.5.2.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.5.2)
+**v3.5.3 更新內容**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.3/pikapang_v3.5.3.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.3/pikapang_v3.5.3.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.5.3)
 
-本版同步推出**楓星懶人包 `v3.5.2`** 與**楓星測謊助手 `v1.7.5`**（**重要安全與穩定度強制升級版本**）：全面升級**測謊與 AI 自動回覆雲端安全架構**（開箱即用免填授權串，AI 自動回覆介面精簡為「**API 節點：台港澳／大陸**」並完整保留既有人設與記憶）；新增**免翻牆多節點高速自動更新（支援跨來源自動備援與斷點續傳）與遠端版本相容性保護**；強化本機授權驗簽、執行期完整性與 Discord 本人白名單安全防護；並修正**測謊送字偶發重複與判定異常**、還原**幻影斗篷極速上瞬與無跨圖記憶防誤進回圖**、強化**楓葉古城城門內地形走位**、修復**狂狼勇士方向指令搓招**與補齊**職業設定精靈劍豪鍵位**；完整保留 `v3.5.1` 以下全部既有功能。
+本版同步推出**楓星懶人包 `v3.5.3`** 與**楓星測謊助手 `v1.7.6`**：在「✨ BUFF與技能」的**連續釋放鍵 1～3**與**定點定時技能表（16 列）**每列最前方新增獨立「**啟用**」開關（支援雙擊表格列快速切換，方便切換帳號免刪設定）；AI 自動回覆新增「**自訂中轉站**」選項並於內建節點自動篩選開放模型與無痛相容舊版模型設定；最佳化**幻影斗篷連續上瞬流暢度**；修正**測謊輪播特定角標偶發誤讀**並強化輸入框單幀防呆與白話日誌；同時升級**亞太免翻牆高速更新節點**、**大陸 IPv4 優先並發連線與系統代理加密備援**，以及啟動期關鍵元件完整性、防降級及防異常跨機共享等多層系統安全防護；完整保留 `v3.5.2` 以下全部既有功能。
 
 本版保留既有所有設定、錄製檔、學圖與跨地圖記憶資料，純座標與錄製模式維持獨立保存，不需重新設定即可直接使用。
 
