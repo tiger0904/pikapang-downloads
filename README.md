@@ -2,7 +2,7 @@
 
 **作者：皮卡胖｜Discord：`pikapang.`**（安裝、卡密、使用與問題回報都找這裡）
 
-> **現行正式版 `v3.5.9`**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.9/pikapang_v3.5.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.9/pikapang_v3.5.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.5.9)｜[《參數調整與技能搭配指南》](參數調整與技能搭配指南.md)
+> **現行正式版 `v3.5.9`**｜[下載 ZIP](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.9/pikapang_v3.5.9.zip)｜[SHA-256 校驗檔](https://github.com/tiger0904/pikapang-downloads/releases/download/V3.5.9/pikapang_v3.5.9.zip.sha256)｜[完整更新說明](https://github.com/tiger0904/pikapang-downloads/releases/tag/V3.5.9)｜[《UI 介面完整細項教學（附圖）》](UI介面完整細項教學.md)｜[《參數調整與技能搭配指南》](參數調整與技能搭配指南.md)
 
 ---
 
@@ -15,7 +15,7 @@
 - **背景畫面持續全黑多層自癒**：管線卡死自動潔淨重啟、多組相容畫面通道實測切換、重連後即時清舊快取並於自動暫停態維持低頻體檢自動復位。
 - **無痛升級**：已安裝 `v3.5.2`～`v3.5.8` 的用戶開啟後直接按頂部 **立即更新** 即可原地驗章升級，所有配置檔、錄製檔、名牌模板與跨圖記憶完整保留。
 
-> 想把各職業效率、跳攻時機、步距與微調參數發揮到極致，請搭配閱讀 **[《參數調整與技能搭配指南》](參數調整與技能搭配指南.md)**。
+> 想對照**每一頁與進階視窗實拍介面圖**逐欄了解全部功能，請見 **[《UI 介面完整細項教學（附 28 張實拍圖）》](UI介面完整細項教學.md)**；想把各職業效率、跳攻時機、步距與微調參數發揮到極致，請搭配閱讀 **[《參數調整與技能搭配指南》](參數調整與技能搭配指南.md)**。
 
 ---
 
